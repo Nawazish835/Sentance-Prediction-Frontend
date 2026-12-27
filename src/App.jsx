@@ -15,8 +15,8 @@ function App() {
     try {
       const endpoint =
         mode === "word"
-          ? "http://127.0.0.1:8000/predict"
-          : "http://127.0.0.1:8000/predict-sentence";
+          ? "https://sentance-prediction-backend.onrender.com/predict"
+          : "https://sentance-prediction-backend.onrender.com/predict-sentence";
 
       const res = await fetch(endpoint, {
         method: "POST",
